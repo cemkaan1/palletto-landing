@@ -23,6 +23,7 @@
 - [Palettentausch-App für Fahrer](https://palletto.de/palettentausch-app.html): Erfassung mit Unterschrift, offline nutzbar
 - [Palettenschein-Vorlage](https://palletto.de/palettenschein-vorlage.html): Was auf den Schein gehört + digitale Alternative
 - [Lücken-Erkennung](https://palletto.de/luecken-erkennung.html): Vergessene Paletten automatisch erkennen
+- [Ladungsträger verwalten](https://palletto.de/ladungstraeger-verwaltung.html): Europalette, Gitterbox, Halbpalette, Rollcontainer, E2-Kiste u. a. – eigenes Konto je Art und Kunde, Fahrer erfasst nur hinterlegte Arten
 - [Kunden-Portal](https://palletto.de/kunden-portal.html): Kunden sehen ihren Palettensaldo per Link
 - [Echtheitsprüfung per QR-Code](https://palletto.de/echtheitspruefung-qr-code.html): Fälschungssichere Palettenscheine mit Prüfsumme
 

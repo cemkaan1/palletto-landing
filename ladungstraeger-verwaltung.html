@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ladungsträger verwalten: Europalette, Gitterbox &amp; Co. | Palletto</title>
+  <meta name="description" content="Europalette, Gitterbox, Halbpalette, Rollcontainer, E2-Kiste: Jeder Ladungsträger bekommt in Palletto ein eigenes Konto je Kunde. Der Fahrer erfasst nur, was mit dem Kunden getauscht wird.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F1B2D">
+  <link rel="canonical" href="https://palletto.de/ladungstraeger-verwaltung.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Ladungsträger verwalten – Europalette, Gitterbox &amp; Co. auf einem Schein">
+  <meta property="og:description" content="Jeder Ladungsträger bekommt ein eigenes Konto je Kunde. Der Fahrer erfasst nur, was mit dem Kunden getauscht wird – nichts wird zusammengerechnet.">
+  <meta property="og:url" content="https://palletto.de/ladungstraeger-verwaltung.html">
+  <meta property="og:image" content="https://palletto.de/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/palletto.css?v=5">
+  <link rel="preload" href="/assets/fonts/jakarta-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@graph": [
+    { "@type": "WebPage", "@id": "https://palletto.de/ladungstraeger-verwaltung.html", "name": "Ladungsträger verwalten", "inLanguage": "de-DE", "description": "Europalette, Gitterbox, Halbpalette, Rollcontainer, E2-Kiste: Jeder Ladungsträger bekommt in Palletto ein eigenes Konto je Kunde. Der Fahrer erfasst nur, was mit dem Kunden getauscht wird.", "isPartOf": { "@type": "WebSite", "name": "Palletto", "url": "https://palletto.de/" } },
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://palletto.de/" },
+      { "@type": "ListItem", "position": 2, "name": "Ladungsträger verwalten", "item": "https://palletto.de/ladungstraeger-verwaltung.html" } ]},
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "Welche Ladungsträger kann ich mit Palletto erfassen?", "acceptedAnswer": { "@type": "Answer", "text": "Europalette, Halbpalette (Düsseldorfer), Gitterbox, Rollcontainer, H1-Kunststoffpalette, E2-Kiste, Dolly, Aufsatzrahmen, Einwegpalette und CHEP-Palette. Dazu kannst du eigene Arten anlegen, zum Beispiel eine Kühlbox." } },
+      { "@type": "Question", "name": "Werden Gitterboxen mit Europaletten verrechnet?", "acceptedAnswer": { "@type": "Answer", "text": "Nein. Jeder Ladungsträger hat ein eigenes Konto. 3 abgegebene Europaletten und 4 mitgenommene Gitterboxen ergeben +3 Europaletten und −4 Gitterboxen – nie −1." } },
+      { "@type": "Question", "name": "Kann der Fahrer aus Versehen den falschen Ladungsträger erfassen?", "acceptedAnswer": { "@type": "Answer", "text": "Er sieht nur die Arten, die beim Kunden hinterlegt sind. Andere Arten lassen sich für diesen Kunden nicht erfassen – das prüft auch die Datenbank, nicht nur die App." } },
+      { "@type": "Question", "name": "Was passiert mit CHEP- und Einwegpaletten?", "acceptedAnswer": { "@type": "Answer", "text": "Sie werden auf dem Schein mitgezählt, laufen aber nicht in ein Tauschkonto. CHEP-Paletten gehören einem Mietpool, Einwegpaletten werden nicht getauscht – ein Saldo wäre dort falsch." } },
+      { "@type": "Question", "name": "Kann ich eigene Ladungsträger anlegen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Manager und Leitung legen eigene Arten an, die dann für die ganze Firma gelten. Arten werden nie gelöscht, nur archiviert – alte Scheine bleiben lesbar." } },
+      { "@type": "Question", "name": "Wie übernehme ich bestehende Gitterbox-Salden?", "acceptedAnswer": { "@type": "Answer", "text": "Über den Anfangssaldo im Kundenkonto: je Kunde und Ladungsträger, mit Stichtag und Grund. Das ist freiwillig – ohne Eintrag startet das Konto bei 0." } },
+      { "@type": "Question", "name": "Sieht mein Kunde seine Gitterbox-Salden?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Der Palettenschein, das PDF, die E-Mail und das Kunden-Portal zeigen alle Ladungsträger in eigenen Zeilen und eigenen Konten." } },
+      { "@type": "Question", "name": "Was passiert, wenn ich bei einem Kunden eine Art abwähle?", "acceptedAnswer": { "@type": "Answer", "text": "Der Fahrer kann sie dann nicht mehr erfassen. Ein offener Saldo bleibt aber sichtbar – Palletto warnt dich vorher, damit nichts verloren geht." } }
+    ]} ]}
+  </script>
+</head>
+<body class="bg-sand text-ink font-sans antialiased">
+<div id="site-header"></div>
+<main>
+
+<!-- Hero -->
+<section class="relative px-6 pt-10 lg:pt-16 pb-4 overflow-hidden">
+  <div class="pointer-events-none absolute inset-x-0 top-0 h-[560px] -z-10" style="background:radial-gradient(60% 55% at 15% 0%, rgba(93,214,178,.24), transparent 60%), radial-gradient(55% 55% at 88% 5%, rgba(255,149,0,.18), transparent 55%);"></div>
+  <div class="max-w-4xl mx-auto">
+    <nav aria-label="Breadcrumb" class="text-sm text-navy/50 mb-6"><a href="/" class="hover:text-orange">Start</a> <span class="mx-1.5">›</span> <span class="text-navy/70">Ladungsträger verwalten</span></nav>
+    <div class="eyebrow mb-5"><span class="slat"><svg width="12" height="12" viewBox="0 0 18 18" aria-hidden="true"><g fill="#fff"><rect x="2" y="3" width="14" height="3" rx="1.2"/><rect x="2" y="7.5" width="14" height="3" rx="1.2"/><rect x="2" y="12" width="14" height="3" rx="1.2"/></g></svg></span><span class="lbl">Ladungsträger</span></div>
+    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight mb-6">Europalette, Gitterbox &amp; Co. – <span class="text-orange">jede Art mit eigenem Konto</span></h1>
+    <p class="text-lg lg:text-xl text-navy/70 leading-relaxed max-w-2xl mb-6">Ein Schein, mehrere Ladungsträger. Jede Art läuft in ein eigenes Konto je Kunde – nichts wird zusammengerechnet. Und der Fahrer sieht nur das, was mit diesem Kunden wirklich getauscht wird.</p>
+    <div class="flex flex-col sm:flex-row gap-3">
+      <a href="https://app.palletto.de/registrieren" class="btn-primary" data-cta="trial" data-cta-ort="ladungstraeger-hero"><span class="swap"><span>30 Tage kostenlos testen</span><span>Ohne Kreditkarte</span></span><span class="ico"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></span></a>
+      <a href="/kontakt.html" class="btn-ghost">Demo-Tour buchen</a>
+    </div>
+  </div>
+</section>
+
+<!-- Kurz erklärt -->
+<section class="px-6 py-8"><div class="max-w-4xl mx-auto card p-7 lg:p-8"><p class="text-lg text-navy/80 leading-relaxed"><strong class="text-ink">Kurz erklärt:</strong> Ladungsträger – auch Lademittel oder Ladehilfsmittel genannt – sind alles, worauf oder worin Ware transportiert wird: Europaletten, Gitterboxen, Halbpaletten, Rollcontainer, E2-Kisten und mehr. In Palletto legst du je Kunde fest, welche davon getauscht werden. Der Fahrer erfasst genau diese Arten auf einem Palettenschein, und jede Art führt ein eigenes Konto: Wer schuldet wem wie viele Gitterboxen – getrennt von den Europaletten.</p></div></section>
+
+<!-- Problem -->
+<section class="px-6 py-14 lg:py-20"><div class="max-w-3xl mx-auto">
+  <div class="eyebrow mb-5"><span class="slat"><svg width="12" height="12" viewBox="0 0 18 18" aria-hidden="true"><g fill="#fff"><rect x="2" y="3" width="14" height="3" rx="1.2"/><rect x="2" y="7.5" width="14" height="3" rx="1.2"/><rect x="2" y="12" width="14" height="3" rx="1.2"/></g></svg></span><span class="lbl">Das Problem</span></div>
+  <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-4">Warum „nur Europaletten“ nicht reicht</h2>
+  <p class="text-lg text-navy/70 leading-relaxed mb-6">Beim Kunden wird selten nur eine Sorte getauscht. Da gehen drei Europaletten raus, vier Gitterboxen kommen zurück, dazu ein Rollcontainer. Auf dem Papierschein landet das im Freitext – oder gar nicht. Die Folgen kennt jede Dispo:</p>
+  <ul class="space-y-3 text-navy/80">
+    <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✗</span> <span><strong>Alles in einen Topf:</strong> Gitterboxen werden mit Paletten zusammengezählt, und am Ende stimmt keine der beiden Zahlen.</span></li>
+    <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✗</span> <span><strong>Nebenlisten:</strong> Gitterboxen in Excel, Rollcontainer auf dem Whiteboard, E2-Kisten im Kopf des Fahrers.</span></li>
+    <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✗</span> <span><strong>Teure Verluste:</strong> Eine Gitterbox ist ein Vielfaches einer Europalette wert. Wer sie nicht sauber führt, verliert hier das meiste Geld.</span></li>
+    <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✗</span> <span><strong>Falsch erfasst:</strong> Der Fahrer trägt eine Art ein, die mit diesem Kunden gar nicht getauscht wird – und das Konto ist schief.</span></li>
+  </ul>
+</div></section>
+
+<!-- Beispiel-Schein -->
+<section class="px-6 py-14 lg:py-20 overflow-hidden"><div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+  <div class="order-2 lg:order-1 relative">
+    <div class="glow-mint absolute -inset-4 -z-10 rounded-[2rem]"></div>
+    <div class="card shadow-xl overflow-hidden max-w-sm mx-auto p-0">
+      <div class="p-6 border-b border-line">
+        <div class="text-xs text-navy/50 uppercase tracking-wider font-semibold mb-1">Palettenschein PS-2026-01234</div>
+        <div class="font-display text-xl font-bold">Müller Getränke GmbH</div>
+      </div>
+      <div class="p-6">
+        <div class="grid grid-cols-3 text-[10px] text-navy/50 uppercase tracking-wide font-semibold pb-1.5 border-b border-line"><span>Art</span><span class="text-center">↓ Abgegeben</span><span class="text-center">↑ Mitgenommen</span></div>
+        <div class="grid grid-cols-3 items-center py-3 border-b border-line"><span class="font-semibold">Europalette</span><span class="text-center font-display text-xl font-bold">3</span><span class="text-center font-display text-xl font-bold text-navy/40">0</span></div>
+        <div class="grid grid-cols-3 items-center py-3"><span class="font-semibold">Gitterbox</span><span class="text-center font-display text-xl font-bold text-navy/40">0</span><span class="text-center font-display text-xl font-bold">4</span></div>
+        <div class="text-[10px] text-navy/50 uppercase tracking-wide font-semibold mt-4 mb-2">Konto danach</div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded-xl border border-line p-4 text-center"><div class="text-[10px] text-navy/50 uppercase tracking-wide mb-1">Europalette</div><div class="font-display text-2xl font-bold">+3</div><div class="text-xs text-navy/60">Kunde schuldet dir</div></div>
+          <div class="rounded-xl border border-line p-4 text-center"><div class="text-[10px] text-navy/50 uppercase tracking-wide mb-1">Gitterbox</div><div class="font-display text-2xl font-bold">−4</div><div class="text-xs text-navy/60">Du schuldest dem Kunden</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="order-1 lg:order-2">
+    <div class="eyebrow mb-5"><span class="slat"><svg width="12" height="12" viewBox="0 0 18 18" aria-hidden="true"><g fill="#fff"><rect x="2" y="3" width="14" height="3" rx="1.2"/><rect x="2" y="7.5" width="14" height="3" rx="1.2"/><rect x="2" y="12" width="14" height="3" rx="1.2"/></g></svg></span><span class="lbl">Die Lösung</span></div>
+    <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-6">Ein Schein, mehrere Zeilen – getrennte Konten</h2>
+    <p class="text-lg text-navy/70 leading-relaxed mb-6">Jede Art steht auf dem Schein in einer eigenen Zeile und bucht in ihr eigenes Konto. +3 Europaletten und −4 Gitterboxen ergeben eben nicht −1, sondern zwei klare Salden.</p>
+    <ul class="space-y-3 text-navy/80">
+      <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span><strong>Nie verrechnet</strong> – jede Art hat ihren eigenen Saldo je Kunde</span></li>
+      <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span><strong>Ein Beleg</strong> – eine Unterschrift für alle Zeilen</span></li>
+      <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span><strong>Klare Sprache</strong> – „Kunde hat 1 Gitterbox“ statt kryptischer Kürzel</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- Arten -->
+<section class="px-6 py-14 lg:py-20 bg-white border-y border-line"><div class="max-w-6xl mx-auto">
+  <div class="max-w-3xl mb-10">
+    <div class="eyebrow mb-5"><span class="slat"><svg width="12" height="12" viewBox="0 0 18 18" aria-hidden="true"><g fill="#fff"><rect x="2" y="3" width="14" height="3" rx="1.2"/><rect x="2" y="7.5" width="14" height="3" rx="1.2"/><rect x="2" y="12" width="14" height="3" rx="1.2"/></g></svg></span><span class="lbl">Alle Arten</span></div>
+    <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-4">Diese Ladungsträger kennt Palletto</h2>
+    <p class="text-lg text-navy/70 leading-relaxed">Zehn Arten sind fest eingebaut. Was fehlt, legst du selbst an. Tauschbare Arten führen ein Konto je Kunde, CHEP- und Einwegpaletten werden nur gezählt.</p>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">Europalette</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange/10 text-orange">Konto</span></div><p class="text-sm text-navy/65">1200 × 800 mm · der Standard im Palettentausch, mit EPAL-Klassen.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">Gitterbox</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange/10 text-orange">Konto</span></div><p class="text-sm text-navy/65">1240 × 835 mm · teuer und oft unter dem Radar – jetzt mit eigenem Saldo.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">Halbpalette / Düsseldorfer</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange/10 text-orange">Konto</span></div><p class="text-sm text-navy/65">800 × 600 mm · typisch im Handel und bei Displays.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">Rollcontainer / Rollwagen</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange/10 text-orange">Konto</span></div><p class="text-sm text-navy/65">Für Filialbelieferung und Getränkelogistik.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">H1-Kunststoffpalette</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange/10 text-orange">Konto</span></div><p class="text-sm text-navy/65">1200 × 800 mm · hygienisch, z. B. für Lebensmittel.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">E2-Kiste</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange/10 text-orange">Konto</span></div><p class="text-sm text-navy/65">600 × 400 mm · Fleisch- und Frischelogistik.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">Dolly / Rollbrett</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange/10 text-orange">Konto</span></div><p class="text-sm text-navy/65">600 × 400 mm · für Kisten-Stapel im Markt.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">Aufsatzrahmen</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange/10 text-orange">Konto</span></div><p class="text-sm text-navy/65">1200 × 800 mm · macht aus der Palette eine Box.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">CHEP-Palette</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-line text-navy/60">Nur gezählt</span></div><p class="text-sm text-navy/65">Gehört einem Mietpool und wird nicht getauscht – steht auf dem Schein, ohne Saldo.</p></div>
+    <div class="card p-6"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">Einwegpalette</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-line text-navy/60">Nur gezählt</span></div><p class="text-sm text-navy/65">Wird nicht zurückgetauscht – dokumentiert, aber ohne Konto.</p></div>
+    <div class="card p-6 md:col-span-2 lg:col-span-2 border-orange/30 bg-orange/5"><div class="flex items-start justify-between gap-3 mb-1.5"><h3 class="font-display text-lg font-bold">Deine eigene Art</h3><span class="inline-flex text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-orange text-white">Frei wählbar</span></div><p class="text-sm text-navy/65">Kühlbox, Spezialgestell, Kundenbehälter: Manager und Leitung legen eigene Ladungsträger an – tauschbar mit Konto oder nur gezählt. Sie gelten für die ganze Firma.</p></div>
+  </div>
+</div></section>
+
+<!-- So geht's -->
+<section class="px-6 py-14 lg:py-20"><div class="max-w-6xl mx-auto">
+  <div class="max-w-3xl mb-10">
+    <div class="eyebrow mb-5"><span class="slat"><svg width="12" height="12" viewBox="0 0 18 18" aria-hidden="true"><g fill="#fff"><rect x="2" y="3" width="14" height="3" rx="1.2"/><rect x="2" y="7.5" width="14" height="3" rx="1.2"/><rect x="2" y="12" width="14" height="3" rx="1.2"/></g></svg></span><span class="lbl">So geht's</span></div>
+    <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-4">In drei Schritten zu sauberen Konten</h2>
+  </div>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="card p-7"><div class="w-10 h-10 rounded-full bg-orange text-white font-display font-bold inline-flex items-center justify-center mb-4">1</div><h3 class="font-display text-xl font-bold mb-2">Beim Kunden festlegen</h3><p class="text-navy/70 leading-relaxed">Im Büro hakst du beim Kunden an, was mit ihm getauscht wird – zum Beispiel Europalette und Gitterbox. Einmal eingestellt, gilt es für jede Tour.</p></div>
+    <div class="card p-7"><div class="w-10 h-10 rounded-full bg-orange text-white font-display font-bold inline-flex items-center justify-center mb-4">2</div><h3 class="font-display text-xl font-bold mb-2">Fahrer tippt an</h3><p class="text-navy/70 leading-relaxed">In der Fahrer-App erscheinen nur diese Arten. Er tippt an, was getauscht wurde, und zählt je Art Abgegeben und Mitgenommen. Gibt es nur eine Art, ist sie schon ausgewählt.</p></div>
+    <div class="card p-7"><div class="w-10 h-10 rounded-full bg-orange text-white font-display font-bold inline-flex items-center justify-center mb-4">3</div><h3 class="font-display text-xl font-bold mb-2">Konten laufen mit</h3><p class="text-navy/70 leading-relaxed">Nach der Unterschrift bucht jede Zeile in ihr Konto. Bilanz, Kontoauszug, PDF und Kunden-Portal zeigen jede Art getrennt – ohne dass im Büro jemand nachträgt.</p></div>
+  </div>
+</div></section>
+
+<!-- Fahrer -->
+<section class="px-6 py-14 lg:py-20 overflow-hidden"><div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+  <div>
+    <div class="eyebrow mb-5"><span class="slat"><svg width="12" height="12" viewBox="0 0 18 18" aria-hidden="true"><g fill="#fff"><rect x="2" y="3" width="14" height="3" rx="1.2"/><rect x="2" y="7.5" width="14" height="3" rx="1.2"/><rect x="2" y="12" width="14" height="3" rx="1.2"/></g></svg></span><span class="lbl">Für den Fahrer</span></div>
+    <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-6">Der Fahrer sieht nur, was er braucht</h2>
+    <p class="text-lg text-navy/70 leading-relaxed mb-6">Zehn Arten auf dem Handy wären zehn Möglichkeiten, sich zu vertippen. Deshalb zeigt die App beim Kunden nur die Ladungsträger, die dort wirklich getauscht werden.</p>
+    <ul class="space-y-3 text-navy/80">
+      <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span><strong>Nur hinterlegte Arten</strong> – andere lassen sich für diesen Kunden nicht erfassen. Das prüft die Datenbank, nicht nur die App.</span></li>
+      <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span><strong>Eine Art = schon gewählt</strong> – bei reinen Europaletten-Kunden ändert sich für den Fahrer nichts.</span></li>
+      <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span><strong>8 Sprachen, auch offline</strong> – ohne Empfang wartet der Schein auf dem Handy und geht später raus.</span></li>
+      <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span><strong>Papierschein abfotografieren</strong> – mit dem Datum vom Papier, die Mengen je Art trägt der Fahrer ein.</span></li>
+      <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span><strong>Stand je Art auf Wunsch</strong> – im Menü „Kunden“ sieht der Fahrer, wie viele Gitterboxen offen sind. Abschaltbar für die ganze Firma.</span></li>
+    </ul>
+  </div>
+  <div class="relative">
+    <div class="glow-mint absolute -inset-4 -z-10 rounded-[2rem]"></div>
+    <div class="card shadow-xl overflow-hidden max-w-sm mx-auto p-0">
+      <div class="p-6 border-b border-line"><div class="text-xs text-navy/50 uppercase tracking-wider font-semibold mb-1">Fahrer-App · Schritt 1</div><div class="font-display text-xl font-bold">Was wurde getauscht?</div></div>
+      <div class="p-6">
+        <div class="grid grid-cols-2 gap-3 mb-5">
+          <div class="rounded-xl border border-orange/30 bg-orange/5 p-4 text-center"><div class="font-semibold">Europalette</div><div class="text-xs text-orange font-semibold mt-1">✓ gewählt</div></div>
+          <div class="rounded-xl border border-orange/30 bg-orange/5 p-4 text-center"><div class="font-semibold">Gitterbox</div><div class="text-xs text-orange font-semibold mt-1">✓ gewählt</div></div>
+        </div>
+        <div class="text-[10px] text-navy/50 uppercase tracking-wide font-semibold mb-2">Gitterbox</div>
+        <div class="grid grid-cols-2 border border-line rounded-xl overflow-hidden">
+          <div class="p-4 text-center border-r border-line"><div class="text-[10px] text-navy/50 uppercase tracking-wide mb-1">Abgegeben</div><div class="font-display text-2xl font-bold">↓ 0</div></div>
+          <div class="p-4 text-center"><div class="text-[10px] text-navy/50 uppercase tracking-wide mb-1">Mitgenommen</div><div class="font-display text-2xl font-bold">↑ 4</div></div>
+        </div>
+        <p class="text-xs text-navy/50 mt-4">Nur die bei Müller Getränke hinterlegten Arten werden angezeigt.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- Überall drin -->
+<section class="px-6 py-14 lg:py-20 bg-white border-y border-line"><div class="max-w-6xl mx-auto">
+  <div class="max-w-3xl mb-10">
+    <div class="eyebrow mb-5"><span class="slat"><svg width="12" height="12" viewBox="0 0 18 18" aria-hidden="true"><g fill="#fff"><rect x="2" y="3" width="14" height="3" rx="1.2"/><rect x="2" y="7.5" width="14" height="3" rx="1.2"/><rect x="2" y="12" width="14" height="3" rx="1.2"/></g></svg></span><span class="lbl">Durchgängig</span></div>
+    <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-4">Nicht nur auf dem Schein – überall</h2>
+    <p class="text-lg text-navy/70 leading-relaxed">Ein Ladungsträger, der nur in der App existiert, hilft niemandem. Deshalb zieht sich jede Art durch das ganze System.</p>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">📄 Schein &amp; PDF</h3><p class="text-sm text-navy/65">Jede Art in eigener Zeile, mit beiden Unterschriften, QR-Code und Fotos. Druckfertig als PDF.</p></div>
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">✅ QR-Echtheitsprüfung</h3><p class="text-sm text-navy/65">Der Prüfcode sichert jede Zeile ab. Wird später eine Menge geändert – egal bei welcher Art –, gilt der Schein nicht mehr als echt.</p></div>
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">📊 Bilanz je Art</h3><p class="text-sm text-navy/65">Umschalter für jeden Ladungsträger, Zeiträume von Heute bis Gesamt, als PDF für Monatsabschluss und Kundengespräch.</p></div>
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">👤 Kundenkonto</h3><p class="text-sm text-navy/65">Alle Konten des Kunden nebeneinander, Kontoauszug je Art mit „Stand danach“ – jede Bewegung nachvollziehbar.</p></div>
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">🔗 Kunden-Portal &amp; E-Mail</h3><p class="text-sm text-navy/65">Dein Kunde sieht seine Salden je Art per Link und bekommt den Schein auf Wunsch direkt per E-Mail.</p></div>
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">🧾 Nacherfassen im Büro</h3><p class="text-sm text-navy/65">Papierbelege nachtragen mit allen Arten des Kunden – gebucht am Tag, der auf dem Beleg steht.</p></div>
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">🔎 Scheine-Liste &amp; CSV</h3><p class="text-sm text-navy/65">Filtern nach Ladungsträger, Export mit einer Zeile je Art – direkt weiter in Excel oder die Buchhaltung.</p></div>
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">🚚 Umlagerungen</h3><p class="text-sm text-navy/65">Ladungsträger zwischen deinen Depots verschieben – mehrere Arten auf einer Umlagerung, blind gezählt beim Empfang.</p></div>
+    <div class="card p-6"><h3 class="font-display text-lg font-bold mb-1.5">🤝 Partner &amp; Subunternehmer</h3><p class="text-sm text-navy/65">Gib einem Partner ein einzelnes Kundenkonto frei: Er sieht den Saldo je Ladungsträger – und sonst nichts.</p></div>
+  </div>
+</div></section>
+
+<!-- Sicherheit -->
+<section class="px-6 py-14 lg:py-20 bg-ink text-white overflow-hidden"><div class="max-w-4xl mx-auto text-center">
+  <div class="eyebrow mb-5 mx-auto"><span class="slat"><svg width="12" height="12" viewBox="0 0 18 18" aria-hidden="true"><g fill="#fff"><rect x="2" y="3" width="14" height="3" rx="1.2"/><rect x="2" y="7.5" width="14" height="3" rx="1.2"/><rect x="2" y="12" width="14" height="3" rx="1.2"/></g></svg></span><span class="lbl">Nachvollziehbar</span></div>
+  <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-5">Nichts verschwindet einfach</h2>
+  <p class="text-lg text-white/70 leading-relaxed max-w-2xl mx-auto mb-10">Ein unterschriebener Schein bleibt, wie er ist. Arten werden nie gelöscht, nur archiviert. Wählst du bei einem Kunden eine Art ab, bleibt ein offener Saldo sichtbar – Palletto warnt dich vorher.</p>
+  <div class="grid md:grid-cols-3 gap-4 text-left">
+    <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><div class="font-display text-lg font-bold mb-1.5">Unveränderbar</div><p class="text-sm text-white/65">Schein und Zeilen sind nach dem Speichern fest. Korrekturen laufen über neue Buchungen.</p></div>
+    <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><div class="font-display text-lg font-bold mb-1.5">Anfangssaldo je Art</div><p class="text-sm text-white/65">Bestehende Gitterbox-Salden übernimmst du freiwillig mit Stichtag und Grund.</p></div>
+    <div class="rounded-2xl border border-white/10 bg-white/5 p-6"><div class="font-display text-lg font-bold mb-1.5">Protokoll</div><p class="text-sm text-white/65">Wer welche Art angelegt, geändert oder archiviert hat, steht im Änderungsprotokoll.</p></div>
+  </div>
+</div></section>
+
+<!-- Vorher / Nachher -->
+<section class="px-6 py-14 lg:py-20"><div class="max-w-5xl mx-auto">
+  <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-8 text-center">Vorher und nachher</h2>
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="card p-7"><div class="text-xs text-navy/50 uppercase tracking-wider font-semibold mb-4">Papier &amp; Excel</div>
+      <ul class="space-y-3 text-navy/70">
+        <li class="flex items-start gap-3"><span class="text-navy/40 mt-0.5">✗</span> <span>Gitterboxen im Freitext oder auf einer Extra-Liste</span></li>
+        <li class="flex items-start gap-3"><span class="text-navy/40 mt-0.5">✗</span> <span>Arten werden zusammengezählt, keiner traut der Zahl</span></li>
+        <li class="flex items-start gap-3"><span class="text-navy/40 mt-0.5">✗</span> <span>Fahrer trägt ein, was ihm einfällt</span></li>
+        <li class="flex items-start gap-3"><span class="text-navy/40 mt-0.5">✗</span> <span>Kunde fragt an – Büro sucht in drei Ordnern</span></li>
+      </ul>
+    </div>
+    <div class="card p-7 border-orange/30"><div class="text-xs text-orange uppercase tracking-wider font-semibold mb-4">Mit Palletto</div>
+      <ul class="space-y-3 text-navy/80">
+        <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span>Jede Art in eigener Zeile auf einem unterschriebenen Schein</span></li>
+        <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span>Eigenes Konto je Art und Kunde, nie verrechnet</span></li>
+        <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span>Fahrer sieht nur die Arten, die beim Kunden hinterlegt sind</span></li>
+        <li class="flex items-start gap-3"><span class="text-orange mt-0.5">✓</span> <span>Kunde schaut im Portal selbst nach – je Art</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- Verwandte Themen -->
+<section class="px-6 py-14 lg:py-20 bg-white border-y border-line"><div class="max-w-6xl mx-auto"><h2 class="font-display text-2xl lg:text-3xl font-bold tracking-tight mb-8">Verwandte Themen</h2><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+  <a href="/palettenkonto-software.html" class="card p-6 block"><h3 class="font-display text-lg font-bold mb-1.5">Palettenkonto-Software →</h3><p class="text-sm text-navy/65">Salden je Kunde automatisch.</p></a>
+  <a href="/palettentausch-app.html" class="card p-6 block"><h3 class="font-display text-lg font-bold mb-1.5">Palettentausch-App →</h3><p class="text-sm text-navy/65">Erfassung durch die Fahrer.</p></a>
+  <a href="/kunden-portal.html" class="card p-6 block"><h3 class="font-display text-lg font-bold mb-1.5">Kunden-Portal →</h3><p class="text-sm text-navy/65">Kunden sehen ihren Saldo selbst.</p></a>
+  <a href="/echtheitspruefung-qr-code.html" class="card p-6 block"><h3 class="font-display text-lg font-bold mb-1.5">QR-Echtheitsprüfung →</h3><p class="text-sm text-navy/65">Fälschungssichere Scheine.</p></a>
+  <a href="/blog/epal-vs-eur-palette/" class="card p-6 block"><h3 class="font-display text-lg font-bold mb-1.5">EPAL vs. EUR-Palette →</h3><p class="text-sm text-navy/65">Was tauschfähig ist.</p></a>
+  <a href="/blog/palettenkonto-fuehren/" class="card p-6 block"><h3 class="font-display text-lg font-bold mb-1.5">Palettenkonto führen →</h3><p class="text-sm text-navy/65">Best Practices.</p></a>
+</div></div></section>
+
+<!-- FAQ -->
+<section class="px-6 py-14 lg:py-20"><div class="max-w-3xl mx-auto"><h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-8 text-center">Häufige Fragen</h2><div class="space-y-3">
+  <details class="acc card p-5"><summary class="flex items-center justify-between font-display font-bold text-lg">Welche Ladungsträger kann ich mit Palletto erfassen?<svg class="acc-arrow w-5 h-5 text-orange shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 9l6 6 6-6"/></svg></summary><p class="text-navy/70 leading-relaxed mt-3">Europalette, Halbpalette (Düsseldorfer), Gitterbox, Rollcontainer, H1-Kunststoffpalette, E2-Kiste, Dolly, Aufsatzrahmen, Einwegpalette und CHEP-Palette. Dazu kannst du eigene Arten anlegen, zum Beispiel eine Kühlbox.</p></details>
+  <details class="acc card p-5"><summary class="flex items-center justify-between font-display font-bold text-lg">Werden Gitterboxen mit Europaletten verrechnet?<svg class="acc-arrow w-5 h-5 text-orange shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 9l6 6 6-6"/></svg></summary><p class="text-navy/70 leading-relaxed mt-3">Nein. Jeder Ladungsträger hat ein eigenes Konto. 3 abgegebene Europaletten und 4 mitgenommene Gitterboxen ergeben +3 Europaletten und −4 Gitterboxen – nie −1.</p></details>
+  <details class="acc card p-5"><summary class="flex items-center justify-between font-display font-bold text-lg">Kann der Fahrer aus Versehen den falschen Ladungsträger erfassen?<svg class="acc-arrow w-5 h-5 text-orange shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 9l6 6 6-6"/></svg></summary><p class="text-navy/70 leading-relaxed mt-3">Er sieht nur die Arten, die beim Kunden hinterlegt sind. Andere Arten lassen sich für diesen Kunden nicht erfassen – das prüft auch die Datenbank, nicht nur die App.</p></details>
+  <details class="acc card p-5"><summary class="flex items-center justify-between font-display font-bold text-lg">Was passiert mit CHEP- und Einwegpaletten?<svg class="acc-arrow w-5 h-5 text-orange shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 9l6 6 6-6"/></svg></summary><p class="text-navy/70 leading-relaxed mt-3">Sie werden auf dem Schein mitgezählt, laufen aber nicht in ein Tauschkonto. CHEP-Paletten gehören einem Mietpool, Einwegpaletten werden nicht getauscht – ein Saldo wäre dort falsch.</p></details>
+  <details class="acc card p-5"><summary class="flex items-center justify-between font-display font-bold text-lg">Kann ich eigene Ladungsträger anlegen?<svg class="acc-arrow w-5 h-5 text-orange shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 9l6 6 6-6"/></svg></summary><p class="text-navy/70 leading-relaxed mt-3">Ja. Manager und Leitung legen eigene Arten an, die dann für die ganze Firma gelten. Arten werden nie gelöscht, nur archiviert – alte Scheine bleiben lesbar.</p></details>
+  <details class="acc card p-5"><summary class="flex items-center justify-between font-display font-bold text-lg">Wie übernehme ich bestehende Gitterbox-Salden?<svg class="acc-arrow w-5 h-5 text-orange shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 9l6 6 6-6"/></svg></summary><p class="text-navy/70 leading-relaxed mt-3">Über den Anfangssaldo im Kundenkonto: je Kunde und Ladungsträger, mit Stichtag und Grund. Das ist freiwillig – ohne Eintrag startet das Konto bei 0.</p></details>
+  <details class="acc card p-5"><summary class="flex items-center justify-between font-display font-bold text-lg">Sieht mein Kunde seine Gitterbox-Salden?<svg class="acc-arrow w-5 h-5 text-orange shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 9l6 6 6-6"/></svg></summary><p class="text-navy/70 leading-relaxed mt-3">Ja. Der Palettenschein, das PDF, die E-Mail und das Kunden-Portal zeigen alle Ladungsträger in eigenen Zeilen und eigenen Konten.</p></details>
+  <details class="acc card p-5"><summary class="flex items-center justify-between font-display font-bold text-lg">Was passiert, wenn ich bei einem Kunden eine Art abwähle?<svg class="acc-arrow w-5 h-5 text-orange shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 9l6 6 6-6"/></svg></summary><p class="text-navy/70 leading-relaxed mt-3">Der Fahrer kann sie dann nicht mehr erfassen. Ein offener Saldo bleibt aber sichtbar – Palletto warnt dich vorher, damit nichts verloren geht.</p></details>
+</div></div></section>
+
+<!-- CTA -->
+<section class="px-6 py-14 lg:py-20"><div class="max-w-6xl mx-auto relative overflow-hidden rounded-[2.5rem] bg-ink text-white px-8 py-14 lg:px-16 lg:py-16 text-center"><div class="absolute inset-0 -z-0" style="background:radial-gradient(50% 80% at 15% 0%, rgba(93,214,178,.22), transparent 60%), radial-gradient(50% 90% at 90% 100%, rgba(255,149,0,.28), transparent 60%);"></div><div class="relative max-w-xl mx-auto"><h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mb-4">Jede Gitterbox im Blick.</h2><p class="text-lg text-white/65 leading-relaxed mb-8">30 Tage kostenlos, keine Kreditkarte. Europaletten, Gitterboxen und alles andere auf einem Schein.</p><a href="https://app.palletto.de/registrieren" class="btn-primary" data-cta="trial" data-cta-ort="ladungstraeger-ende"><span class="swap"><span>30 Tage kostenlos testen</span><span>Los geht's</span></span><span class="ico"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></span></a></div></div></section>
+
+</main>
+<div id="site-footer"></div>
+<script>Promise.all([fetch('/_header.html').then(function(r){return r.text();}),fetch('/_footer.html').then(function(r){return r.text();})]).then(function(p){document.getElementById('site-header').innerHTML=p[0];document.getElementById('site-footer').innerHTML=p[1];}).catch(function(){});</script>
+<script src="/assets/consent.js" defer></script>
+</body>
+</html>

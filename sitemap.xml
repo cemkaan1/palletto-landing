@@ -61,6 +61,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://palletto.de/ladungstraeger-verwaltung.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://palletto.de/impressum.html</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>yearly</changefreq>
