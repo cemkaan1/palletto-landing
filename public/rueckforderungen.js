@@ -1,0 +1,11 @@
+(() => {
+  const type=document.getElementById('rf-type'), open=document.getElementById('rf-open'), price=document.getElementById('rf-price'), returned=document.getElementById('rf-return');
+  if(!type || !open || !price || !returned) return;
+  const examples={epal:{name:'Europaletten',open:80,price:12,returned:30},gibo:{name:'Gitterboxen',open:12,price:50,returned:5},roll:{name:'Rollcontainer',open:24,price:90,returned:8}};
+  const int=new Intl.NumberFormat('de-DE',{maximumFractionDigits:0}), euro=new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'});
+  const get=id=>document.getElementById(id); const calc=(n,max,round=false)=>{const a=Number(n);return Math.max(0,Math.min(max,Number.isFinite(a)?(round?Math.floor(a):a):0));};
+  function update(){const quantity=calc(open.value,1000000,true), cost=calc(price.value,100000), back=calc(returned.value,quantity,true), left=quantity-back; returned.max=String(quantity);returned.value=String(back);returned.disabled=quantity===0;
+    get('rf-result-type').textContent=examples[type.value].name;get('rf-return-label').textContent=int.format(back)+' Stück';get('rf-remaining').innerHTML=int.format(left)+' <small>Stück</small>';get('rf-returned').textContent=int.format(back);get('rf-still').textContent=int.format(left);get('rf-before').textContent=euro.format(quantity*cost);get('rf-after').textContent=euro.format(left*cost);get('rf-relief').textContent=euro.format(back*cost);get('rf-return-fill').style.width=(quantity?back/quantity*100:0)+'%';get('rf-calc-bar').style.background=quantity?'#ffb64f':'#e5eaf0';get('rf-calc-bar').setAttribute('aria-label',`${int.format(back)} von ${int.format(quantity)} Stück zurückgegeben`);}
+  function example(){const d=examples[type.value];open.value=d.open;price.value=d.price;returned.max=d.open;returned.value=d.returned;update();}
+  type.addEventListener('change',example);get('rf-reset').addEventListener('click',()=>{type.value='epal';example();});[open,price,returned].forEach(el=>el.addEventListener('input',update));open.addEventListener('change',()=>{open.value=calc(open.value,1000000,true);update();});price.addEventListener('change',()=>{price.value=calc(price.value,100000);update();});update();
+})();

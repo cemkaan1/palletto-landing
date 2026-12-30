@@ -1,0 +1,1 @@
+{"name":"palletto-website-relaunch","private":true,"version":"1.0.0","type":"module","engines":{"node":"22.x"},"scripts":{"test":"node --test tests/*.test.js","build":"node scripts/check-site.js"}}

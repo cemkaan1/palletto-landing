@@ -1,2 +1,7 @@
-_PHASE1_DEPLOY.md
-*.zip
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+.DS_Store
+*.local

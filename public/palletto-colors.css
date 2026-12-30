@@ -1,0 +1,189 @@
+/* Palletto contrast system: navy / amber / clear white. Presentation only. */
+:root{
+ --p-ink:#10243b;--p-navy:#091c34;--p-navy-2:#102c50;--p-blue:#1b58a2;
+ --p-orange:#ff9500;--p-orange-light:#ffb444;--p-orange-dark:#a45100;
+ --p-paper:#fff;--p-slate:#425c75;--p-line:#ccdae7;
+ --p-dark-field:radial-gradient(ellipse at 98% 5%,#235ca3 0%,transparent 60%),linear-gradient(125deg,#081a30 8%,#112b4c 100%);
+ --p-dark-section:radial-gradient(ellipse at 94% 8%,#1e50a0 0%,transparent 64%),linear-gradient(140deg,#07192f 0%,#102b4b 75%,#153d66 100%);
+ --p-warm-field:radial-gradient(ellipse at 100% 85%,#ffb34e 0%,transparent 54%),radial-gradient(ellipse at 89% 0%,#95bdeb 0%,transparent 54%),linear-gradient(105deg,#fff 8%,#f5f8fd 52%,#edf5ff 100%);
+ --p-card-warm:radial-gradient(ellipse at 96% 100%,#ff9b12 0%,transparent 66%),linear-gradient(145deg,#fff 20%,#fff4e2 65%,#ffd18a);
+ --p-card-blue:radial-gradient(ellipse at 96% 100%,#528ed6 0%,transparent 72%),linear-gradient(143deg,#fff 19%,#e0eeff 65%,#adcdf3);
+ --p-card-teal:radial-gradient(ellipse at 96% 100%,#34aeb5 0%,transparent 68%),linear-gradient(143deg,#fff 22%,#e3f7f5 65%,#acdeda);
+ --p-orange-band:linear-gradient(112deg,#ffb543 0%,#ff970c 64%,#ff8900 100%);
+}
+body{color:var(--p-ink)}
+/* Clear brand CTA hierarchy. Only navigation and marketing CTAs, not working controls. */
+.header .nav-demo,.header .mobile-actions .btn.primary,main a.btn.primary,.closing-cta a.btn.primary{
+ background:var(--p-orange)!important;border-color:var(--p-orange)!important;color:var(--p-ink)!important;box-shadow:0 6px 18px #fa87002b;
+}
+.header .nav-demo:hover,.header .mobile-actions .btn.primary:hover,main a.btn.primary:hover,.closing-cta a.btn.primary:hover{background:#ffb13a!important;border-color:#ffb13a!important;color:#10243b!important}
+.header .nav-demo:focus-visible,main a.btn:focus-visible{outline:3px solid #2e75c0;outline-offset:4px}
+/* Home: a high-contrast opening, with a bright orange signature and a saturated product stage. */
+.opener{background:var(--p-dark-field);color:#fff}
+.opener::before{height:100%;background:radial-gradient(ellipse at 80% 34%,#2866b148,transparent 58%);opacity:1}
+.opener h1,.opener h1 strong{color:#fff}.opener h1 strong{color:#ffac32}
+.opener h1 .hero-subline{color:#d8e6f5}
+.opener-intro>p{color:#e1eaf4}.opener-category{color:#ffd096}
+.opener-intro .btn.subtle{background:#ffffff0b;border-color:#92b4d7;color:#fff;box-shadow:none}
+.opener-intro .btn.subtle:hover{background:#ffffff1a;color:white}
+.showcase-shell{background:radial-gradient(ellipse at 2% 102%,#fca33b 0%,#b96b27 19%,transparent 52%),radial-gradient(ellipse at 100% 0%,#2d70c1 0%,transparent 67%),linear-gradient(130deg,#283f63,#12385f 75%,#1f4e82);border-color:#6b95c1;box-shadow:0 20px 60px #010b1d5e}
+.showcase-tabs button{background:#173655d9;border-color:#7c9bc2;color:#fff}
+.showcase-tabs button:hover{background:#274e7a;color:white}.showcase-tabs button[aria-selected="true"]{background:#ffac30;border-color:#ffac30;color:#0d243c;box-shadow:0 4px 14px #0002}
+.showcase-note,.showcase-note a,.live-side-copy h2,.screen-info h2,.screen-info a,.live-link,.real-driver-link{color:#fff;border-color:#cfe3fa}
+.live-side-copy p,.screen-info p,.older-view{color:#e6eef7}.opener-benefits>div{border-color:#6a8bb17d}.opener-benefits b{color:#fff}.opener-benefits span{color:#d1e2f5}
+.live-dashboard,.live-chart,.real-screen,.driver-photo{border-color:#b9d1ed;box-shadow:0 16px 38px #03162973}
+.proof-section{background:#fff;border-bottom-color:#d6e0ec}.proof-grid strong{color:#143758}.proof-grid strong span{color:#b65b00}.proof-header p{color:#102a47}
+.carriers-focus{background:#fff}.decision-value{background:#f0f5fc;border-block:1px solid #cfdeed}.compare-panel{background:#133353;border-color:#b7cadf}.compare-before{background:#fff}.compare-after{background:radial-gradient(ellipse at 98% 8%,#285d9b,transparent 75%),#102f51}.compare-after h3{color:#fff}.compare-after>span{color:#ffca80}.compare-after li{color:#eef5fd;border-color:#7492b467}.compare-after li::before{color:#ffb543}.compare-foot p{color:#304a64}
+.platform,.security,.final-cta{background:var(--p-dark-section)}.flow-hub{background:linear-gradient(140deg,#2767ab,#112e50 65%)}
+.security-card{background:linear-gradient(150deg,#244b7d,#142f52);border-color:#5a7ba6;box-shadow:inset 0 1px 0 #e4efff19,0 12px 30px #030e2452}
+.module-driver,.module-customer{background:var(--p-card-warm)}.module-office,.module-org{background:var(--p-card-blue)}.module-hall{background:var(--p-card-teal)}.module-carriers{background:#f0f5fc}.module-card{border-color:#c3d3e2;box-shadow:0 8px 26px #142b440b}.module-type{color:#24496d}.module-copy h3{color:#102b47}.module-copy p:not(.module-type){color:#344e68}.module-more{color:#153b64;border-color:#2b5b8d}
+.function-overview{background:#fff}.function-row:nth-child(even){background:#edf4fc}.function-table{border-color:#cadce9}.onboarding{background:linear-gradient(115deg,#edf4fc,#e8f1fd 55%,#ffdca9)}.step-number{background:#ffac32;color:#10243b}.value{background:#edf4fc}.loss-result{background:#ffe0ac;border-color:#eeac54;color:#603600}.loss-result strong{color:#653700}.calc-net{background:#dcecff;border-color:#b8d1ef}
+/* Subpage hero rhythm: dark navy for major platform/control pages, warm color fields for operational pages. */
+.product-page :is(.lc-hero,.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero){background:var(--p-dark-field);color:#fff}
+.product-page :is(.lc-hero,.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero) h1{color:#fff}
+.product-page :is(.lc-hero,.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero) h1 :is(em,span){color:#ffac32}
+.product-page :is(.mg-intro,.pk-hero .pk-lead,.bi-hero-copy,.aw-intro,.dp-hero-copy,.lc-hero-copy)>p,.product-page .pk-hero .pk-lead{color:#e1eaf4}
+.product-page :is(.mg-hero .mg-eyebrow,.pk-hero .pk-label,.bi-hero .bi-kicker,.aw-hero .aw-kicker,.dp-hero .dp-label){color:#ffbe69!important}
+.product-page :is(.lc-hero,.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero) :is(.product-crumb,.lc-crumb){color:#b9cfe5}
+.product-page :is(.lc-hero,.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero) :is(.product-crumb,.lc-crumb) a{color:#e5effb}
+.product-page :is(.lc-hero,.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero) :is(.product-crumb,.lc-crumb) span:last-child{color:#fff}
+.product-page :is(.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero) .btn.subtle{background:#ffffff0b;color:#fff;border-color:#94b3d5;box-shadow:none}.product-page :is(.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero) .btn.subtle:hover{background:#ffffff1b;color:white}
+.product-page :is(.mg-benefits,.pk-promise,.bi-benefits,.aw-three,.dp-impact,.lc-hero-proof){border-color:#7899bf80;color:white}
+.product-page :is(.mg-benefits,.pk-promise,.bi-benefits,.aw-three,.dp-impact) :is(div,article){border-color:#7899bf80}
+.product-page :is(.mg-benefits,.pk-promise,.bi-benefits,.aw-three,.dp-impact) :is(strong,b){color:#fff}
+.product-page :is(.mg-benefits,.pk-promise,.bi-benefits,.aw-three,.dp-impact) span{color:#d2e3f4}
+.product-page :is(.bi-caption,.pk-shot-credit){color:#d3e3f3!important}.product-page .mg-quick{color:#c6daed!important}
+/* Keep the actual product screenshots, dashboard text and UI surfaces light. */
+.mg-hero-art{border-color:#7599bf;box-shadow:0 16px 50px #010b1d58}.mg-hero-note,.mg-desktop,.mg-mobile{color:#163048}
+.bi-hero-art,.pk-hero-art,.aw-dashboard{color:#163048}.dp-network{background:radial-gradient(ellipse at 56% 40%,#285d97,transparent 65%),#0c2542;border-color:#597eaa;box-shadow:0 20px 55px #03132767}
+.product-page :is(.ps-hero,.fa-hero,.lu-hero,.hm-hero,.kp-hero,.qr-hero){background:var(--p-warm-field)}
+.product-page :is(.ps-hero,.lu-hero,.hm-hero,.kp-hero,.qr-hero) h1{color:#10243b}
+.product-page :is(.ps-hero,.lu-hero,.hm-hero,.kp-hero,.qr-hero) h1 em{color:#984b00}
+.product-page :is(.ps-hero,.lu-hero,.hm-hero,.kp-hero,.qr-hero) .btn.subtle{background:#fff;border-color:#7498be;color:#16344f}
+.product-page .fa-hero-panel{background:radial-gradient(ellipse at 0% 100%,#2a61a0,transparent 66%),#081c33;border:1px solid #3c72a9;box-shadow:0 18px 48px #132f5144}
+.fa-hero h1 em{color:#ffb443}.ps-hero-stage,.qr-scene{background:radial-gradient(ellipse at 4% 92%,#ff9d1e 0%,#d87b27 22%,transparent 64%),radial-gradient(ellipse at 95% 0%,#3679c2,transparent 62%),linear-gradient(135deg,#10263f,#163b60);border-color:#567ca7;box-shadow:0 20px 50px #18395c39}
+.qr-scene{color:#152d42}.qr-scene-caption{color:#f5faff!important;text-shadow:0 1px 3px #0e233e}
+/* Deliberately colorful product and interaction panels; preserve the light UI cards on top. */
+.mg-journey,.qr-demo,.hm-demo,.dp-access-demo,.pk-demo,.lu-example{background:linear-gradient(135deg,#d9eaff 0%,#c2d9f4 52%,#ffcf89 100%);border-color:#acc8e6}
+.mg-journey-steps button[aria-pressed=true]{border-color:#1d5792}.mg-journey-steps button[aria-pressed=true] .mg-step-icon{background:#ffb446;color:#14243b}
+.mg-role-office,.mg-role-manager{background:var(--p-card-blue)}.mg-role-driver,.mg-role-hall{border-color:#9bbad5}.mg-workflow,.hm-feature-section,.dp-role-section,.bi-inventory,.fa-explorer,.aw-scope,.kp-access{background:#edf4fc}.mg-bar-partner{background:#f38c00}.mg-bar-stock{background:#1b5b9a}.mg-bar-transit{background:#24a8b1}.mg-board-kpis>div.mg-total{background:#15385e;border-color:#15385e}
+:is(.pk-flow-art,.pk-flow-saldo,.pk-flow-check,.pk-bilanz-art,.pk-location-art,.pk-proof-art,.ps-flow-visual,.ps-evidence-feature,.lc-multitype,.lc-use-board,.bi-location-panel,.lu-rule-art,.lu-tile-backfill,.qr-use-panel,.kp-phone-art){background:var(--p-card-blue)!important}
+:is(.pk-driver-art,.pk-partner-visual,.ps-flow-sign .ps-flow-visual,.kp-share-art,.kp-paper-art,.bi-feature,.lu-print-art,.lu-reason-art,.lu-backfill-art,.lu-mobile-visual,.hm-inv-art,.hm-feature-notes,.dp-share-card,.qr-use-customer,.lc-use-flow){background:var(--p-card-warm)!important}
+.bi-feature-blue,.hm-feature-types,.dp-audit-card{background:var(--p-card-teal)!important}
+.ps-flow-deliver .ps-flow-visual{background:var(--p-dark-section)!important}
+.fa-language-shell{background:linear-gradient(120deg,#d5eaff,#eef5fd 50%,#ffd18a)}.fa-language-stage{background:var(--p-card-blue)}.fa-benefit-warm{background:var(--p-card-warm)}.fa-benefit-cool{background:var(--p-card-blue)}
+:is(.pk-dark,.lu-dark,.bi-dark,.hm-transfer-section,.dp-dark,.kp-dark,.aw-dark,.qr-dark,.mg-connected,.lc-control,.ps-demo,.fa-offline){background:var(--p-dark-section)}
+.mg-module-grid a{background:#1c4779;border-color:#5e8cc6}.mg-module-grid a:hover{background:#2760a0}.mg-module-icon{background:#3267a2;color:#ffd18a}.mg-module-grid p{color:#e1ecf8}.mg-module-grid b{color:#ffcb83}
+/* Strong final action zones. Explicitly reset headings and paragraphs for readable contrast. */
+.product-page :is(.product-cta,.mg-cta,.lc-end,.ps-end,.fa-end){background:var(--p-orange-band)!important;color:var(--p-ink)!important}
+.product-page :is(.product-cta,.mg-cta,.lc-end,.ps-end,.fa-end) :is(h2,h2 span,h2 em,p){color:#10243b!important}
+.product-page :is(.product-cta,.mg-cta,.lc-end,.ps-end,.fa-end) a.btn.primary{background:#10243b!important;border-color:#10243b!important;color:white!important;box-shadow:0 8px 20px #6a35002a}
+.product-page :is(.product-cta,.mg-cta,.lc-end,.ps-end,.fa-end) a.btn.primary:hover{background:#214b78!important;border-color:#214b78!important;color:white!important}
+/* Demo and footer. Strong, differentiated form backdrop, neutral inputs. */
+.demo-main{background:radial-gradient(ellipse at 0% 100%,#5799df 0%,transparent 57%),radial-gradient(ellipse at 100% 88%,#ff9d14 0%,transparent 55%),linear-gradient(140deg,#e1efff 0%,#fff 45%,#ffddb1 100%)}
+.demo-heading h1 em{color:#a75300}.demo-heading>p:not(.eyebrow){color:#34516d}.demo-card{background:#fff;border-color:#b8cce1;box-shadow:0 18px 60px #142d4e24}
+.closing-stage{background:#e8f1fc}.closing-copy{background:var(--p-card-warm)}.closing-copy h2 em{color:#9e4d00}.closing-copy p{color:#314a61}.closing-main{background:linear-gradient(145deg,#081c33 0%,#102c4d 62%,#143c65 100%)}.closing-trust-band{background:#edf4fc}.trust-card{border-color:#becee1}
+@media(max-width:760px){.opener::before{background:none}.showcase-shell{background:linear-gradient(160deg,#23568c,#123b62 78%,#b9702b)}.product-page :is(.ps-hero,.fa-hero,.lu-hero,.hm-hero,.kp-hero,.qr-hero){background:linear-gradient(170deg,#fff 8%,#e5f0ff 47%,#ffd28c 100%)}.product-page :is(.mg-hero,.pk-hero,.bi-hero,.aw-hero,.dp-hero){background:linear-gradient(155deg,#081a30,#133759 78%,#235a95)}.product-page :is(.mg-benefits,.pk-promise,.bi-benefits,.aw-three,.dp-impact) :is(div,article){border-color:#7899bf80}}
+/* Captions sit inside light illustration frames, so use dark text there. */
+.product-page .bi-hero-art .bi-caption,.product-page .pk-hero-art .pk-shot-credit{color:#344e68!important}
+.demo-benefits,.demo-benefits span::before{color:#18344e}
+
+/* Keep the stock metric dark: its amber number and white labels are designed for navy. */
+.lc-use-stock{background:var(--p-dark-section);color:#fff}
+.lc-use-stock strong{color:#ffb443}
+.lc-use-stock>div span,.lc-use-stock .lc-use-zero{color:#e5eff9}
+.lc-use-stock .lc-use-zero{border-color:#9bb7d06b}
+/* Protect text-bearing surfaces independently from decorative image backdrops. */
+:root{--p-card-blue:radial-gradient(ellipse at 96% 100%,#71a3dc 0%,transparent 72%),linear-gradient(143deg,#fff 19%,#e0eeff 65%,#adcdf3)}
+.module-copy p:not(.module-type),.module-card .visual-caption,.module-card .module-type{color:#19344f}
+.product-page :is(.lc-multitype,.mg-role-office .mg-role-copy,.mg-role-manager .mg-role-copy,.ps-evidence-feature,.fa-benefit-copy,.lu-tile-backfill .lu-tile-copy,.bi-location-intro,.bi-feature-text,.hm-feature-copy,.dp-bento-card,.qr-use-panel) p{color:#19344f}
+.product-page .lc-multitype .lc-small,.product-page :is(.mg-role-office,.mg-role-manager) .mg-role-label,.product-page .fa-benefit-copy .fa-link,.product-page .bi-location-total>span,.product-page #bi-stock-note{color:#19344f}
+.product-page .dp-kpis article:not(.dp-kpi-primary)>small,.product-page .dp-caret{color:#435b70}
+.product-page :is(.ps-hero,.fa-hero,.lu-hero,.hm-hero,.kp-hero,.qr-hero) .product-crumb,.product-page :is(.ps-hero,.fa-hero,.lu-hero,.hm-hero,.kp-hero,.qr-hero) .product-crumb a{color:#29445e}
+.product-page :is(.hm-lead,.kp-lead,.qr-lead,.kp-mini,.qr-quick,.hm-hero-quick,.lu-kicker,.hm-label,.kp-label,.qr-kicker){color:#19344f}
+.demo-heading .eyebrow,.demo-heading>p:not(.eyebrow){color:#19344f}
+/* Photo captions have a stable, opaque backing, regardless of image or gradient. */
+.product-page .bi-hero-art .bi-caption,.product-page .pk-hero-art .pk-shot-credit{background:#fff;color:#29445e!important;border-radius:4px;padding:3px 6px}
+.product-page .bi-image-caption{background:#142b41;color:#fff}
+.product-page .hm-photo-caption,.product-page .qr-scene-caption{background:#142b41;color:#fff!important;padding:5px 8px;border-radius:5px;left:12px;right:12px;text-shadow:none}
+.product-page .ps-stage-transfer>span:nth-child(2){background:#142b41;padding:4px 8px;border-radius:4px;color:#fff}
+/* Keep dark-stage copy on deep colors, including narrow/mobile layouts. */
+.showcase-shell{background:radial-gradient(ellipse at 2% 102%,#a65b1c 0%,#824a24 19%,transparent 52%),radial-gradient(ellipse at 100% 0%,#2d70c1 0%,transparent 67%),linear-gradient(130deg,#283f63,#12385f 75%,#1f4e82)}
+@media(max-width:760px){.showcase-shell{background:linear-gradient(160deg,#23568c,#123b62 78%,#815029)}}
+
+/* Marketing typography: balanced letter spacing, with moderate word separation.
+   Explicit spacing prevents legacy per-section negative tracking from squeezing copy. */
+body{letter-spacing:.002em;word-spacing:.06em}
+body :is(h1,h2,h3,h4){font-family:Jakarta,Arial,sans-serif!important;letter-spacing:-.012em!important;word-spacing:.07em!important;overflow-wrap:anywhere;hyphens:auto}
+body :is(h1,h2){line-height:1.13}
+body h3{line-height:1.25}
+body :is(h1,h2,h3,h4) :is(strong,b,em,span){letter-spacing:-.012em!important;word-spacing:.07em!important}
+body :is(p,li,blockquote,dd,dt,figcaption,label,summary){letter-spacing:.002em!important;word-spacing:.065em!important}
+body :is(p,li,blockquote,dd,dt,figcaption) :is(strong,b,em,span){letter-spacing:inherit;word-spacing:inherit}
+body :is(a,button,input,select,textarea){letter-spacing:.002em!important;word-spacing:.05em!important}
+body :is(.eyebrow,.opener-category,.product-kicker){letter-spacing:.08em!important;word-spacing:.065em!important}
+body :is(.mega-group h2,.footer-group h3,.closing-group h3){letter-spacing:.002em!important;word-spacing:.055em!important;line-height:1.45}
+.opener h1{font-weight:400;line-height:1.13}
+.opener h1 strong{font-weight:700}
+.product-page h1{line-height:1.13!important}
+.product-page h2{line-height:1.15!important}
+.product-page h3{line-height:1.26!important}
+@media(max-width:600px){body :is(h1,h2,h3,h4),body :is(h1,h2,h3,h4) :is(strong,b,em,span){word-spacing:.06em!important}}
+/* Longer German compound words must stay within their layout columns. */
+body :is(h1,h2,h3){overflow-wrap:anywhere;hyphens:auto}
+body .opener h1 strong{overflow-wrap:anywhere}
+.product-page .product-faq h2{font-size:clamp(1.95rem,3.2vw,3rem)}
+@media(min-width:1000px){
+ .product-page .pk-hero h1{font-size:clamp(2.7rem,4.7vw,5.1rem)}
+ .product-page .aw-intro h1{font-size:clamp(2.8rem,4.85vw,4.95rem)}
+}
+/* Preserve the short, three-line driver hero with the wider typography. */
+@media(min-width:1000px){.product-page .fa-hero h1{font-size:clamp(2.4rem,3.8vw,4.4rem)}}
+
+/* Soft pill-shaped marketing buttons; login stays a plain text link. */
+body :is(.btn,.showcase-tabs button,.menu-toggle,main [role="tab"]){border-radius:999px!important}
+body main button[aria-pressed]:not(.btn):not([role="tab"]){border-radius:12px!important}
+.header .nav-actions .login,.header .mobile-actions .login,.closing-main .closing-login{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none;padding-inline:5px}
+.header .nav-actions .login:hover,.header .mobile-actions .login:hover,.closing-main .closing-login:hover{text-decoration:underline!important;text-underline-offset:5px}
+.header .menu-toggle{background:transparent;border:0;box-shadow:none}
+.header :is(.nav-dropdown>summary,.nav-direct){border-radius:999px!important}
+.header .mega-group>a{border-radius:10px!important}
+.header .nav-dropdown .mega-panel{border-radius:0 0 14px 14px!important}
+.header .dropdown .mega-teaser{border-radius:12px!important}
+.header .mega-visual:not(.photo) img{border-radius:6px}
+@media(max-width:1000px){.header .nav-dropdown .mega-panel{border-radius:0!important}}
+
+/* The hamburger navigation is an accordion, not a row of pill buttons. */
+@media(max-width:1000px){
+ .header .navigation{padding-top:12px;padding-bottom:22px;border-radius:0}
+ .header :is(.nav-dropdown>summary,.navigation>a){border-radius:0!important;min-height:54px;padding:14px 0;border-bottom:1px solid #dce5ef!important}
+ .header .nav-dropdown>summary:focus-visible{outline:2px solid #cc7500;outline-offset:3px}
+ .header .mobile-actions{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:20px}
+ .header .mobile-actions>a[href="https://app.palletto.de/"]{display:none!important}
+ .header .mobile-actions .btn{min-height:48px;width:min(100%,320px);justify-content:center}
+ .header .menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(6px) rotate(45deg)}
+ .header .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+ .header .menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-6px) rotate(-45deg)}
+}
+@media(max-width:600px){.header .mobile-actions .btn{width:100%;max-width:none}}
+
+.industry-detail-link{display:inline-block;margin-top:12px;font-weight:700;font-size:.9rem;text-decoration:underline;text-underline-offset:4px;color:#184d83}
+
+/* Final responsive polish: keep the complete hero navigation discoverable and
+   prevent short editorial headlines from being forced into awkward fragments. */
+.opener .screen-info h2{font-size:clamp(1.85rem,2.7vw,2.8rem);text-wrap:balance;hyphens:none}
+@media(min-width:761px) and (max-width:950px){
+ .product-page .fa-hero-panel{grid-template-columns:1fr;min-height:0}
+ .product-page .fa-hero-copy{padding:32px}
+ .product-page .fa-hero h1{font-size:clamp(2.35rem,5.2vw,3.2rem)}
+ .product-page .fa-hero-image{min-height:0;aspect-ratio:1.75}
+ .product-page .fa-hero-copy>p{max-width:600px}
+ .product-page .hm-hero h1{font-size:clamp(2.2rem,4.3vw,3rem)}
+}
+@media(max-width:760px){
+ .opener .showcase-tabs{flex-wrap:wrap;overflow-x:visible;padding-bottom:0;gap:6px}
+ .opener .showcase-tabs button{min-height:40px;padding:8px 11px;font-size:.79rem;white-space:normal}
+ .opener .screen-info h2{font-size:clamp(1.75rem,6.2vw,2.2rem)}
+ .product-page .lc-hero h1{font-size:clamp(2.25rem,8.6vw,4rem)}
+ .product-page .hm-hero h1{font-size:clamp(2.25rem,8.6vw,4rem)}
+}

@@ -1,4 +1,95 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "buildCommand": "npm run build",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "regions": [
+    "fra1"
+  ],
+  "redirects": [
+    {
+      "source": "/preise",
+      "destination": "/demo",
+      "permanent": true
+    },
+    {
+      "source": "/preise.html",
+      "destination": "/demo",
+      "permanent": true
+    },
+    {
+      "source": "/danke",
+      "destination": "/demo",
+      "permanent": false
+    },
+    {
+      "source": "/danke.html",
+      "destination": "/demo",
+      "permanent": false
+    },
+    {
+      "source": "/so-funktionierts",
+      "destination": "/funktionsumfang",
+      "permanent": true
+    },
+    {
+      "source": "/so-funktionierts.html",
+      "destination": "/funktionsumfang",
+      "permanent": true
+    },
+    {
+      "source": "/palettenschein-software",
+      "destination": "/palettenschein-digitalisieren",
+      "permanent": true
+    },
+    {
+      "source": "/palettenschein-software.html",
+      "destination": "/palettenschein-digitalisieren",
+      "permanent": true
+    },
+    {
+      "source": "/demo-eingang",
+      "destination": "/demo",
+      "permanent": false
+    },
+    {
+      "source": "/demo-eingang.html",
+      "destination": "/demo",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
 }

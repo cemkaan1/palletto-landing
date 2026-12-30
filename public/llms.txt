@@ -1,0 +1,40 @@
+# Palletto
+
+> Palletto ist eine deutsche B2B-Websoftware für die digitale Verwaltung von Ladungsträgern. Fahrer und Hallenmitarbeiter erfassen Paletten, Gitterboxen, Rollcontainer und weitere Arten am Smartphone oder iPad. Büro, Lager, Depots und Geschäftspartner greifen auf passende Informationen zu.
+
+## Kernfunktionen
+- Digitale Belege, Unterschrift und Fotodokumentation, Kundenkonten und Nachweise.
+- Lademittelbestände, Inventuren, Standortverwaltung, Hallenbuchungen und Auswertungen.
+- Mehrsprachige Fahrer-App mit Offline-Erfassung; Synchronisierung bei verfügbarer Verbindung.
+- Persönliche Demo auf Anfrage; keine öffentliche Selbstregistrierung.
+
+## Produktinformationen
+- [Startseite](https://www.palletto.de/)
+- [auswertungen berichte](https://www.palletto.de/auswertungen-berichte)
+- [bestandsverwaltung inventur](https://www.palletto.de/bestandsverwaltung-inventur)
+- [blog](https://www.palletto.de/blog)
+- [datensicherheit](https://www.palletto.de/datensicherheit)
+- [demo](https://www.palletto.de/demo)
+- [depots logistikzentren](https://www.palletto.de/depots-logistikzentren)
+- [depotverwaltung](https://www.palletto.de/depotverwaltung)
+- [echtheitspruefung qr code](https://www.palletto.de/echtheitspruefung-qr-code)
+- [einrichtung](https://www.palletto.de/einrichtung)
+- [funktionsumfang](https://www.palletto.de/funktionsumfang)
+- [hallenmanagement](https://www.palletto.de/hallenmanagement)
+- [handel industrie](https://www.palletto.de/handel-industrie)
+- [kontakt](https://www.palletto.de/kontakt)
+- [kunden portal](https://www.palletto.de/kunden-portal)
+- [ladungstraeger verwaltung](https://www.palletto.de/ladungstraeger-verwaltung)
+- [lager umschlag](https://www.palletto.de/lager-umschlag)
+- [luecken erkennung](https://www.palletto.de/luecken-erkennung)
+- [palettenkonto software](https://www.palletto.de/palettenkonto-software)
+- [palettenmanagement software](https://www.palletto.de/palettenmanagement-software)
+- [palettenschein digitalisieren](https://www.palletto.de/palettenschein-digitalisieren)
+- [palettenschein vorlage](https://www.palletto.de/palettenschein-vorlage)
+- [palettentausch app](https://www.palletto.de/palettentausch-app)
+- [rueckforderungen](https://www.palletto.de/rueckforderungen)
+- [speditionen transport](https://www.palletto.de/speditionen-transport)
+- [ueber uns](https://www.palletto.de/ueber-uns)
+- [wirtschaftlichkeit](https://www.palletto.de/wirtschaftlichkeit)
+
+Kontakt: info@palletto.de

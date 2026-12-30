@@ -25,7 +25,7 @@
 
 "use strict";
 
-const crypto = require("crypto");
+import crypto from "crypto";
 
 /* Bots, Crawler und Monitoring. Ohne diesen Filter bestehen die
    Zahlen zu einem guten Teil aus Maschinen – robots.txt erlaubt
@@ -86,7 +86,7 @@ function herkunft(referrer) {
   }
 }
 
-module.exports = async function (req, res) {
+export default async function (req, res) {
   /* Die Antwort ist immer dieselbe: leer und erfolgreich. Die
      Website soll nie auf uns warten und nie erfahren, ob das
      Zaehlen geklappt hat. */
